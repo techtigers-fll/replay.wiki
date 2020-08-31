@@ -6,7 +6,9 @@
 ***
 
 **The door slammed on the watermelon**
-_ The door slammed on the watermelon_
+
+_The door slammed on the watermelon_
+
 * The door slammed on the watermelon
 1. The door slammed on the watermelon
 2. The door slammed on the watermelon
