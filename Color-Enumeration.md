@@ -1,5 +1,5 @@
 # Color Enumeration
-
+[Link to colors.py](https://github.com/techtigers-fll/replay/blob/master/techtigers/colors.py)
 ## Description
 
 Our Color Enumeration allows us to select a color to stop on, from a selection of 3 colors; Black, White, and Green.
