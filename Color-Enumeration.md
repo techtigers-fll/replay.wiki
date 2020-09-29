@@ -10,4 +10,4 @@ By importing the `Color` enumeration, you can use enumerations like `Color.WHITE
 
 ## Where it is used
 
-In our code, it is imported into the Robot class(robot.py) and used in the function `stop_on_color`. By passing the function a speed, which sensor to sense with, and a Color enumeration, the robot will stop on the specific color with the specific sensor.
+In our code, it is imported into the `Robot` class(robot.py) and used in the function `stop_on_color`. By passing the function a speed, which sensor to sense with, and a Color enumeration, the robot will stop on the specific color with the specific sensor.
