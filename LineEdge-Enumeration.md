@@ -12,4 +12,3 @@ When you import the `LineEdge` enumeration, you can access the values of the enu
 ## Where it is used
 
 In our code, it is imported into the `Robot` class(robot.py) and used in the follow_line function. There, based on the value of 0 or 1, the robot uses the specified logic for that case, following that specific edge.
-

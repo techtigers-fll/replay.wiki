@@ -6,5 +6,7 @@ The following pages are:
 
 > **LineEdge Enumeration**: A description of the LineEdge class/enumeration
 
-> **README**: The README.md file of this repository, explaining this repo's uses
+> **LineSensor Enumeration**: A description of the LineSensor class/enumeration
+
+> **README**: The README.md file of this repository, explaining this repo's uses 
 ***
