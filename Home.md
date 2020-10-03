@@ -8,5 +8,7 @@ The following pages are:
 
 > **LineSensor Enumeration**: A description of the LineSensor class/enumeration
 
+> **Logger Class**: A description of the unfinished Logger Class
+
 > **README**: The README.md file of this repository, explaining this repo's uses 
 ***
