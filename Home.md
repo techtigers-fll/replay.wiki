@@ -10,5 +10,7 @@ The following pages are:
 
 > **Logger Class**: A description of the unfinished Logger Class
 
+> **Pid Class**: A description of the Pid Class
+
 > **README**: The README.md file of this repository, explaining this repo's uses 
 ***
