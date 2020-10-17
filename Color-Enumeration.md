@@ -6,8 +6,13 @@ Our Color Enumeration allows us to select a color to stop on, from a selection o
 
 ## How it Works
 
-By importing the `Color` enumeration, you can use enumerations like `Color.WHITE` to access the values inside that enumeration. For our enumerations, that value is a tuple containing the min and max values of the reflected light values wanted. For example, the value inside `Color.WHITE` is `(90,101)`, signifying that if the reflected light value is between 90 and 100 (This tuple is used as a range value in the function that is using it, so the last value ends 1 less than the last number), the program should stop, because the color sensor senses white. This method can be used for `Color.BLACK` and `Color.GREEN` as well.
+By importing the `Color` enumeration, you can use enumerations like `Color.WHITE` to access the values inside that enumeration. For our enumerations, that value is an  
+object of a class, either `ColorMatcher` or `ReflectedLightMatcher`. For example, the value inside `Color.WHITE` is `ColorMatcher('white')`, and the value inside 
+`Color.BLACK` is `ReflectedLightMatcher(0, 35)`. You can use color or reflected light on each case depending on which one works better. For example, the **WHITE** 
+enumeration uses color and the **BLACK** and **GREEN** enumerations use reflected light. The logistics of the class's use in the `Robot` class(`robot.py`), is in the 
+`ColorMatcher` and `ReflectedLightMatcher` class descriptions.
 
 ## Where it is used
 
-In our code, it is imported into the `Robot` class(robot.py) and used in the function `stop_on_color`. By passing the function a speed, which sensor to sense with, and a Color enumeration, the robot will stop on the specific color with the specific sensor.
+In our code, it is imported into the `Robot` class(robot.py) and used in the function `stop_on_color`. By passing the function a speed, which sensor to sense with, and a 
+Color enumeration, the robot will stop on the specific color with the specific sensor.

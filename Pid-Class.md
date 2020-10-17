@@ -28,6 +28,6 @@ sets the `total_error` to `last_error` * (`elapsed_time` / 1000000) + `total_err
 `last_error` to error, and creates the steering to error, `error_change`, and `total_error` multiplied by kp, kd, and ki respectively, and adds them together. Finally, the
 function returns the negative value of the steering so that it works in our functions.
 
-## Where it is Used
 
+## Where it is Used
 The Pid class is used in the `Robot class`(`robot.py`), in the drive, follow_line, and turn functions.
