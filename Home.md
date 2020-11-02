@@ -2,31 +2,17 @@
 
 The following pages are:
 ***
-> **Color Enumeration**: A description of the Color Class/Enumeration
+> **[Color Enumeration](https://github.com/techtigers-fll/replay/wiki/Color-Enumeration)**: A description of the Color Class/Enumeration
 
- [Link to Color description](https://github.com/techtigers-fll/replay/wiki/Color-Enumeration)
+> **[ColorMatcher Class](https://github.com/techtigers-fll/replay/wiki/ColorMatcher-Class)**: A description of the ColorMatcher hidden Class
 
-> **ColorMatcher Class**: A description of the ColorMatcher hidden Class
+> **[LineEdge Enumeration](https://github.com/techtigers-fll/replay/wiki/LineEdge-Enumeration)**: A description of the LineEdge Class/Enumeration
 
- [Link to ColorMatcher description](https://github.com/techtigers-fll/replay/wiki/ColorMatcher-Class)
+> **[LineSensor Enumeration](https://github.com/techtigers-fll/replay/wiki/LineSensor-Enumeration)**: A description of the LineSensor Class/Enumeration
 
-> **LineEdge Enumeration**: A description of the LineEdge Class/Enumeration
+> **[Logger Class](https://github.com/techtigers-fll/replay/wiki/Logger-Class)**: A description of the unfinished Logger Class
 
- [Link to LineEdge description](https://github.com/techtigers-fll/replay/wiki/LineEdge-Enumeration)
+> **[Pid Class](https://github.com/techtigers-fll/replay/wiki/Pid-Class)**: A description of the Pid Class
 
-> **LineSensor Enumeration**: A description of the LineSensor Class/Enumeration
-
- [Link to LineSensor description](https://github.com/techtigers-fll/replay/wiki/LineSensor-Enumeration)
-
-> **Logger Class**: A description of the unfinished Logger Class
-
- [Link to Logger description](https://github.com/techtigers-fll/replay/wiki/Logger-Class)
-
-> **Pid Class**: A description of the Pid Class
-
- [Link to Pid description](https://github.com/techtigers-fll/replay/wiki/Pid-Class)
-
-> **README**: The README.md file of this repository, explaining this repo's uses 
-
- [Link to README](https://github.com/techtigers-fll/replay/wiki/README)
+> **[README](https://github.com/techtigers-fll/replay/wiki/README)**: The README.md file of this repository, explaining this repo's uses 
 ***
