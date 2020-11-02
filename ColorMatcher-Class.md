@@ -1,5 +1,5 @@
-# ColorMatcher Class
 [Link to color_matcher.py](https://github.com/techtigers-fll/replay/blob/master/techtigers/color_matcher.py)
+# ColorMatcher Class
 ## Description
 
 Our `ColorMatcher` class is a hidden class used only in the `Color` enumeration. It is used to return a True or False to use in the `stop_on_color` function.
@@ -10,7 +10,7 @@ The `ColorMatcher` Class has 2 functions, including the `__init__`.
 
 ### \_\_init__
 
-The `__init__` function has 1 class property. The `self._color_value` property is equal to the color_value input to the class.
+The `__init__` function has 1 class property. The `self._color_value` property is equal to the `color_value` input to the class.
 
 ### is_match
 
