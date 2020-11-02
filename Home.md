@@ -14,5 +14,7 @@ The following pages are:
 
 > **[Pid Class](https://github.com/techtigers-fll/replay/wiki/Pid-Class)**: A description of the Pid Class
 
+> **[ReflectedLightMatcher Class](https://github.com/techtigers-fll/replay/wiki/ReflectedLightMatcher-Class)**: A description of the ReflectedLightMatcher hidden Class
+
 > **[README](https://github.com/techtigers-fll/replay/wiki/README)**: The README.md file of this repository, explaining this repo's uses 
 ***
